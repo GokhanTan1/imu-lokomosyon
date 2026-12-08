@@ -1,0 +1,169 @@
+{
+  "config_snapshot": {
+    "train_config": {
+      "dataset_name": "nogravity_standard_w64_s10",
+      "model_name": "wavenet",
+      "run_name": "run_020",
+      "experiment_tag": "seg_mt_fixed_start_0306",
+      "main_label_mode": "center",
+      "sensor_preset": "all",
+      "personalization_duration_sec": 0.0,
+      "personalization_epochs": 5,
+      "personalization_lr_scale": 0.1,
+      "seed": 42,
+      "epochs": 100,
+      "batch_size": 256,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "grad_clip": 1.0,
+      "lr_scheduler_patience": 5,
+      "lr_scheduler_min_lr": 1e-05,
+      "lambda_trans": 0.25,
+      "transition_task_enabled": true,
+      "transition_label_mode": "start",
+      "transition_shift_samples": 8,
+      "transition_buffer_samples": 10,
+      "transition_focal_gamma": 2.0,
+      "transition_boundary_weight": 2.0,
+      "main_class_weight_mode": "balanced",
+      "transition_class_weight_mode": "inverse_freq",
+      "onset_postprocess_enabled": true,
+      "onset_min_run_length": 2,
+      "onset_merge_gap": 1,
+      "checkpoint_alpha": 0.5,
+      "checkpoint_transition_beta": 0.1,
+      "calibration_enabled": true,
+      "transition_calibration_enabled": true,
+      "calibration_max_iter": 200,
+      "calibration_lr": 0.01,
+      "normalization_tag": "fixed__fixed",
+      "split_id": "fixed",
+      "protocol": "fixed",
+      "early_stop_patience": 15,
+      "num_workers": 4,
+      "dataloader_prefetch_factor": 2,
+      "dataloader_persistent_workers": true,
+      "pin_memory": true
+    },
+    "train_subjects": [
+      "AB06",
+      "AB07",
+      "AB08",
+      "AB09",
+      "AB10",
+      "AB11",
+      "AB12",
+      "AB13",
+      "AB14",
+      "AB15",
+      "AB16",
+      "AB17",
+      "AB18",
+      "AB19"
+    ],
+    "val_subjects": [
+      "AB20",
+      "AB21",
+      "AB23",
+      "AB24"
+    ],
+    "test_subjects": [
+      "AB25",
+      "AB27",
+      "AB28",
+      "AB30"
+    ],
+    "sensor_preset": "all",
+    "sensor_columns": [
+      "foot_Accel_X",
+      "foot_Accel_Y",
+      "foot_Accel_Z",
+      "foot_Gyro_X",
+      "foot_Gyro_Y",
+      "foot_Gyro_Z",
+      "shank_Accel_X",
+      "shank_Accel_Y",
+      "shank_Accel_Z",
+      "shank_Gyro_X",
+      "shank_Gyro_Y",
+      "shank_Gyro_Z",
+      "thigh_Accel_X",
+      "thigh_Accel_Y",
+      "thigh_Accel_Z",
+      "thigh_Gyro_X",
+      "thigh_Gyro_Y",
+      "thigh_Gyro_Z"
+    ]
+  },
+  "split_manifest": {
+    "protocol": "fixed",
+    "split_id": "fixed",
+    "train_subjects": [
+      "AB06",
+      "AB07",
+      "AB08",
+      "AB09",
+      "AB10",
+      "AB11",
+      "AB12",
+      "AB13",
+      "AB14",
+      "AB15",
+      "AB16",
+      "AB17",
+      "AB18",
+      "AB19"
+    ],
+    "val_subjects": [
+      "AB20",
+      "AB21",
+      "AB23",
+      "AB24"
+    ],
+    "test_subjects": [
+      "AB25",
+      "AB27",
+      "AB28",
+      "AB30"
+    ]
+  },
+  "scaler_manifest": {
+    "dataset": "nogravity_standard_w64_s10",
+    "candidates": [
+      "data/reports/scalers/fixed__fixed/nogravity_standard.json"
+    ],
+    "selected": "data/reports/scalers/fixed__fixed/nogravity_standard.json",
+    "selected_exists": true,
+    "selected_size_bytes": 1551,
+    "selected_sha256": "5ae4482900496bc77f6720c705192db26fd6dd39e4e235d468a49c71bb6239c5",
+    "normalize_summary_path": "data/reports/normalize_summary__fixed__fixed.json",
+    "normalize_summary_exists": true
+  },
+  "git_manifest": {
+    "commit": null
+  },
+  "seed_manifest": {
+    "seed": 42
+  },
+  "preprocess_manifest": {
+    "raw_root": "data/raw",
+    "clean_root": "data/clean_csv",
+    "stats": {
+      "files_ok": 5302,
+      "rows_out": 5968584
+    },
+    "warnings": 0,
+    "unit_config": {
+      "accel_input_unit": "g",
+      "accel_output_unit": "g",
+      "gyro_input_unit": "rad/s",
+      "gyro_output_unit": "rad/s"
+    },
+    "gyro_bias": {
+      "protocol": "benchmark_safe",
+      "requested_mode": "none",
+      "effective_mode": "none",
+      "n_init": 200
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "notes": "Bu sweep yalnızca 6/8/10/12_2_4 presetlerini koşar (20 run). 14-4-4 ve 16-2-4 noktaları seg_fixed_multitask_core sonuçlarından okunacak — Faz 1c bitmeden 6 noktalı eğri tamamlanamaz.",
+  "defaults": {
+    "protocol": "fixed",
+    "experiment_tag": "seg_lc",
+    "main_label_mode": "center",
+    "transition_task_enabled": true,
+    "transition_label_mode": "start",
+    "sensor_preset": "all",
+    "epochs": 100,
+    "batch_size": 256,
+    "split_aware_normalization_enabled": true,
+    "transition_calibration_enabled": true,
+    "checkpoint_transition_beta": 0.1,
+    "personalization_duration_sec": 0.0,
+    "dataset": "nogravity_standard_w96_s10",
+    "num_workers": 4,
+    "dataloader_prefetch_factor": 2,
+    "dataloader_persistent_workers": true,
+    "pin_memory": true
+  },
+  "matrix": {
+    "fixed_split_preset": [
+      "6_2_4",
+      "8_2_4",
+      "10_2_4",
+      "12_2_4"
+    ],
+    "model": [
+      "random_forest",
+      "lstm",
+      "cnn_lstm",
+      "tcn",
+      "wavenet"
+    ]
+  }
+}

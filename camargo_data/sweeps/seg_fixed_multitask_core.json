@@ -1,0 +1,42 @@
+{
+  "defaults": {
+    "protocol": "fixed",
+    "experiment_tag": "seg_mt_fixed_start_0306",
+    "main_label_mode": "center",
+    "transition_task_enabled": true,
+    "transition_label_mode": "start",
+    "sensor_preset": "all",
+    "epochs": 100,
+    "batch_size": 256,
+    "split_aware_normalization_enabled": true,
+    "transition_calibration_enabled": true,
+    "checkpoint_transition_beta": 0.1,
+    "personalization_duration_sec": 0.0,
+    "num_workers": 8,
+    "dataloader_prefetch_factor": 4,
+    "dataloader_persistent_workers": true,
+    "pin_memory": true
+  },
+  "matrix": {
+    "fixed_split_preset": [
+      "14_4_4",
+      "16_2_4",
+      "18_2_2"
+    ],
+    "dataset": [
+      "gravity_standard_w64_s10",
+      "gravity_standard_w96_s10",
+      "gravity_standard_w128_s10",
+      "nogravity_standard_w64_s10",
+      "nogravity_standard_w96_s10",
+      "nogravity_standard_w128_s10"
+    ],
+    "model": [
+      "random_forest",
+      "lstm",
+      "cnn_lstm",
+      "tcn",
+      "wavenet"
+    ]
+  }
+}

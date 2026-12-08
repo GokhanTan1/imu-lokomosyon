@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+*.npz
+*.npy
+*.pt
+*.pkl
+/camargo_data/data/

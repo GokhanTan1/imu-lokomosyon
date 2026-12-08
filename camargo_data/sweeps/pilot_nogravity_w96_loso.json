@@ -1,0 +1,40 @@
+{
+  "defaults": {
+    "protocol": "fixed",
+    "dataset": "nogravity_standard_w96_s10",
+    "main_label_mode": "center",
+    "transition_label_mode": "center",
+    "sensor_preset": "all",
+    "epochs": 100,
+    "batch_size": 256,
+    "split_aware_normalization_enabled": true,
+    "transition_calibration_enabled": true,
+    "personalization_duration_sec": 0.0,
+    "num_workers": 4,
+    "dataloader_prefetch_factor": 2,
+    "dataloader_persistent_workers": true,
+    "pin_memory": true
+  },
+  "runs": [
+    {
+      "name": "pilot_tcn",
+      "model": "tcn"
+    },
+    {
+      "name": "pilot_wavenet",
+      "model": "wavenet"
+    },
+    {
+      "name": "pilot_cnn_lstm",
+      "model": "cnn_lstm"
+    },
+    {
+      "name": "pilot_lstm",
+      "model": "lstm"
+    },
+    {
+      "name": "pilot_rf",
+      "model": "random_forest"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "config_snapshot": {
+    "train_config": {
+      "dataset_name": "nogravity_standard_w96_s10",
+      "model_name": "tcn",
+      "run_name": "run_013",
+      "experiment_tag": "seg_mt_time_ref_ablation_16_2_4",
+      "main_label_mode": "center",
+      "sensor_preset": "all",
+      "personalization_duration_sec": 0.0,
+      "personalization_epochs": 5,
+      "personalization_lr_scale": 0.1,
+      "seed": 42,
+      "epochs": 100,
+      "batch_size": 256,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "grad_clip": 1.0,
+      "lr_scheduler_patience": 5,
+      "lr_scheduler_min_lr": 1e-05,
+      "lambda_trans": 0.25,
+      "transition_task_enabled": true,
+      "transition_label_mode": "center",
+      "transition_shift_samples": 8,
+      "transition_buffer_samples": 10,
+      "transition_focal_gamma": 2.0,
+      "transition_boundary_weight": 2.0,
+      "main_class_weight_mode": "balanced",
+      "transition_class_weight_mode": "inverse_freq",
+      "onset_postprocess_enabled": true,
+      "onset_min_run_length": 2,
+      "onset_merge_gap": 1,
+      "checkpoint_alpha": 0.5,
+      "checkpoint_transition_beta": 0.1,
+      "calibration_enabled": true,
+      "transition_calibration_enabled": true,
+      "calibration_max_iter": 200,
+      "calibration_lr": 0.01,
+      "normalization_tag": null,
+      "split_id": "fixed_16_2_4",
+      "protocol": "fixed",
+      "early_stop_patience": 15,
+      "num_workers": 8
+    },
+    "train_subjects": [
+      "AB06",
+      "AB07",
+      "AB08",
+      "AB09",
+      "AB10",
+      "AB11",
+      "AB12",
+      "AB13",
+      "AB14",
+      "AB15",
+      "AB16",
+      "AB17",
+      "AB18",
+      "AB19",
+      "AB20",
+      "AB21"
+    ],
+    "val_subjects": [
+      "AB23",
+      "AB24"
+    ],
+    "test_subjects": [
+      "AB25",
+      "AB27",
+      "AB28",
+      "AB30"
+    ],
+    "sensor_preset": "all",
+    "sensor_columns": [
+      "foot_Accel_X",
+      "foot_Accel_Y",
+      "foot_Accel_Z",
+      "foot_Gyro_X",
+      "foot_Gyro_Y",
+      "foot_Gyro_Z",
+      "shank_Accel_X",
+      "shank_Accel_Y",
+      "shank_Accel_Z",
+      "shank_Gyro_X",
+      "shank_Gyro_Y",
+      "shank_Gyro_Z",
+      "thigh_Accel_X",
+      "thigh_Accel_Y",
+      "thigh_Accel_Z",
+      "thigh_Gyro_X",
+      "thigh_Gyro_Y",
+      "thigh_Gyro_Z"
+    ]
+  },
+  "split_manifest": {
+    "protocol": "fixed",
+    "split_id": "fixed_16_2_4",
+    "train_subjects": [
+      "AB06",
+      "AB07",
+      "AB08",
+      "AB09",
+      "AB10",
+      "AB11",
+      "AB12",
+      "AB13",
+      "AB14",
+      "AB15",
+      "AB16",
+      "AB17",
+      "AB18",
+      "AB19",
+      "AB20",
+      "AB21"
+    ],
+    "val_subjects": [
+      "AB23",
+      "AB24"
+    ],
+    "test_subjects": [
+      "AB25",
+      "AB27",
+      "AB28",
+      "AB30"
+    ]
+  },
+  "scaler_manifest": {
+    "dataset": "nogravity_standard_w96_s10",
+    "candidates": [
+      "data/reports/scalers/nogravity_standard.json"
+    ],
+    "selected": "data/reports/scalers/nogravity_standard.json",
+    "selected_exists": false,
+    "selected_size_bytes": null,
+    "selected_sha256": null,
+    "normalize_summary_path": "data/reports/normalize_summary.json",
+    "normalize_summary_exists": false
+  },
+  "git_manifest": {
+    "commit": null
+  },
+  "seed_manifest": {
+    "seed": 42
+  },
+  "preprocess_manifest": null
+}
